@@ -1,0 +1,116 @@
+{
+	"tasks": [
+		{
+			"id": "1",
+			"task": "Design Homepage",
+			"assignee": "Sarah Lee",
+			"dueDate": "2024-09-01",
+			"status": "In Progress",
+			"priority": "high"
+		},
+		{
+			"id": "2",
+			"task": "Develop API Endpoints",
+			"assignee": "David Chen",
+			"dueDate": "2024-09-03",
+			"status": "Completed",
+			"priority": "medium"
+		},
+		{
+			"id": "3",
+			"task": "Set Up Database",
+			"assignee": "John Doe",
+			"dueDate": "2024-09-05",
+			"status": "Completed",
+			"priority": "low"
+		}
+	],
+	"projects": [
+		{
+			"id": "1",
+			"projectName": "Website Redesign",
+			"description": "Revamp the existing website for modern UX.",
+			"task": "UI/UX Design"
+		},
+		{
+			"id": "2",
+			"projectName": "Mobile App Development",
+			"description": "Build a cross-platform shopping app.",
+			"task": "Frontend Development"
+		},
+		{
+			"id": "3",
+			"projectName": "CRM Migration",
+			"description": "Migrate legacy CRM to a new system.",
+			"task": "Database Migration"
+		},
+		{
+			"id": "4",
+			"projectName": "Analytics Dashboard",
+			"description": "Create a dashboard for real-time analytics.",
+			"task": "Data Visualization"
+		},
+		{
+			"id": "5",
+			"projectName": "Payment Gateway Upgrade",
+			"description": "Upgrade to support UPI and credit cards.",
+			"task": "Payment Module"
+		},
+		{
+			"id": "e665",
+			"projectName": "Update on CRM",
+			"description": "it needs to get updated",
+			"task": "work on it "
+		},
+		{
+			"id": "87b7",
+			"projectName": "vedfa",
+			"description": "dvcdzxvcz",
+			"task": "sdfaasdasd"
+		}
+	],
+	"employees": [
+		{
+			"id": "1",
+			"name": "Jack Smith",
+			"email": "jack@example.com",
+			"department": "Administration",
+			"role": "Admin"
+		},
+		{
+			"id": "2",
+			"name": "Jane Doe",
+			"email": "jane@example.com",
+			"department": "Design",
+			"role": "Designer"
+		},
+		{
+			"id": "3",
+			"name": "John Carter",
+			"email": "john@example.com",
+			"department": "Backend Development",
+			"role": "Developer"
+		},
+		{
+			"id": "4",
+			"name": "Emily Davis",
+			"email": "emily@example.com",
+			"department": "Marketing",
+			"role": "Marketing Manager"
+		},
+		{
+			"id": "5",
+			"name": "Michael Lee",
+			"email": "michael@example.com",
+			"department": "Quality Assurance",
+			"role": "QA Engineer"
+		},
+		{
+			"id": "cdbc",
+			"name": "vedang",
+			"email": "vedang.sarvadhi@gmail.com",
+			"department": "Developer",
+			"role": "React Js"
+		}
+	]
+}
